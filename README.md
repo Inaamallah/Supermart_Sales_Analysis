@@ -1,8 +1,14 @@
 # Supermart Sales Analysis
 
+## Business Problem
+
+Despite experiencing consistent top-line revenue growth over the last fiscal year, Apex Supermart has seen its net profit margins stagnate and, in some quarters, decline. The management team is "data-rich but insight-poor"—they have millions of transaction records but lack visibility into where exactly they are losing money. They suspect that operational inefficiencies, poor pricing strategies on specific products, and a lack of customer retention focus are bleeding the company's profits, but they have no proof.
+
+To address this, the stakeholders have commissioned a data analytics project to diagnose the health of the business.
+
 ## Project Overview
 
-This project analyzes supermart sales data to optimize profitability and operational efficiency for the supermart. By identifying loss-making entities and high-value customers, it provides actionable insights to adjust pricing, streamline store operations, and drive revenue growth.
+This project analyzes Apex sales data to optimize profitability and operational efficiency for the supermart. By identifying loss-making entities and high-value customers, it provides actionable insights to adjust pricing, streamline store operations, and drive revenue growth.
 
 ## Objectives
 
@@ -405,3 +411,4 @@ This project showcases SQL skills essential for database management and analysis
 - **LinkedIn**: [Connect with me professionally](https://www.linkedin.com/in/inaamallah)
 
 Thank you for your interest in this project!
+
