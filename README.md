@@ -400,6 +400,10 @@ from yearly_sales
 
 ```
 ## Dashboard Analysis
+<img width="1155" height="645" alt="image" src="https://github.com/user-attachments/assets/2ebc1e00-5f9b-48a9-b25e-0f0a5bfb4272" />
+<img width="1159" height="645" alt="image" src="https://github.com/user-attachments/assets/6f7eca09-1717-40da-811a-0de5889732aa" />
+
+
 The final Power BI dashboard synthesizes the SQL analysis into a visual command center, providing immediate answers to the "Profitability Paradox."
 
 **Profitability vs. Growth:** The "Trend Chart" visually proves the disconnect where revenue (bars) is rising, but profit margin (line) remains flat, validating the need for deeper efficiency.
@@ -841,4 +845,5 @@ This project showcases SQL skills essential for database management and analysis
 Thank you for your interest in this project!
 
 ---
+
 
