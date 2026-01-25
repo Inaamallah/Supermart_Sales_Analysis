@@ -400,7 +400,11 @@ from yearly_sales
 
 ```
 ## Dashboard Analysis
+
+**Executive Summary**
 <img width="1155" height="645" alt="image" src="https://github.com/user-attachments/assets/2ebc1e00-5f9b-48a9-b25e-0f0a5bfb4272" />
+
+**The Drivers**
 <img width="1159" height="645" alt="image" src="https://github.com/user-attachments/assets/6f7eca09-1717-40da-811a-0de5889732aa" />
 
 
@@ -845,5 +849,6 @@ This project showcases SQL skills essential for database management and analysis
 Thank you for your interest in this project!
 
 ---
+
 
 
